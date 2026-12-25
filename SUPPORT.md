@@ -10,4 +10,4 @@ When opening an issue, include:
 - Value of `codexCliLauncher.cliCommand`
 - Relevant terminal output
 
-For private support, contact [info@mikesoft.it](mailto:info@mikesoft.it) or visit [mikesoft.it](https://mikesoft.it).
+For private support, contact [michael@mikesoft.it](mailto:michael@mikesoft.it) or visit [mikesoft.it](https://mikesoft.it).

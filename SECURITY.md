@@ -8,7 +8,7 @@ Security fixes are provided for the latest published release. Upgrade to the cur
 
 Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.
 
-Use [GitHub private vulnerability reporting](https://github.com/TheStreamCode/codex-cli-launcher/security/advisories/new). If that channel is unavailable, email security concerns to info@mikesoft.it.
+Use [GitHub private vulnerability reporting](https://github.com/TheStreamCode/codex-cli-launcher/security/advisories/new). If that channel is unavailable, email security concerns to michael@mikesoft.it.
 
 Include the affected extension and VS Code versions, operating system, impact, reproduction steps, and any suggested mitigation. Do not include credentials, tokens, or unrelated personal data. You should receive an acknowledgement within 7 days and a status update within 14 days.
 
